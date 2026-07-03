@@ -12,6 +12,7 @@ export default function Loading() {
             src="/music-mania-logo.jpeg"
             alt="Music Mania Music Academy logo"
             fill
+            sizes="96px"
             className="object-cover"
             priority
           />
